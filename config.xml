@@ -1,0 +1,12 @@
+<ESRI.Configuration xmlns="http://schemas.esri.com/Desktop/AddIns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><Name>OneClick OSM Styler</Name><AddInID>{a7c92f10-3e51-4b6a-9d2c-8f14e0b7d523}</AddInID><Description>Detects OSM layers (roads, railways, waterways, buildings, places, POIs) in the map and applies the OSM_Custom_2026 style to all of them with one click. Developed by Mehr Ali.</Description><Version>1.0</Version><Image>Images\osm_toolkit_64.png</Image><Author>Mehr Ali</Author><Company>Mehr Ali</Company><Date>12/08/2026</Date><Targets><Target name="Desktop" version="10.1" /></Targets><AddIn language="PYTHON" library="OSM_Toolkit_Button_Project_addin.py" namespace="OSM_Toolkit_Button_Project_addin"><ArcMap>
+    <Commands>
+        <Button caption="Style All OSM Layers" category="OneClick OSM Styler" class="StyleAllOSMButton" id="OSM_Toolkit_Button_Project_addin.button" image="Images\osm_toolkit_16.png" message="Detects all OSM layers in the map and applies the OSM_Custom_2026 style with one click." tip="Style All OSM Layers"><Help heading="" /></Button>
+        </Commands>
+    <Extensions>
+        </Extensions>
+    <Toolbars>
+        <Toolbar caption="OneClick OSM Styler" category="OneClick OSM Styler" id="OSM_Toolkit_Button_Project_addin.toolbar" showInitially="true"><Items><Button refID="OSM_Toolkit_Button_Project_addin.button" /></Items></Toolbar>
+        </Toolbars>
+    <Menus>
+        </Menus>
+    </ArcMap></AddIn></ESRI.Configuration>
